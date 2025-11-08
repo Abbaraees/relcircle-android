@@ -1,4 +1,4 @@
-package me.abbaraees.relcircle.ui.theme
+package me.abbaraees.relcircle.core.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

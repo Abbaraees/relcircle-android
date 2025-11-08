@@ -1,6 +1,5 @@
-package me.abbaraees.relcircle.ui.theme
+package me.abbaraees.relcircle.core.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
