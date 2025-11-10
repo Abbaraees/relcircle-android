@@ -23,6 +23,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import me.abbaraees.relcircle.R
+import me.abbaraees.relcircle.core.ui.theme.RelCircleTheme
+import me.abbaraees.relcircle.features.onboarding.ui.components.OnboardingIndicator
 
 @Composable
 fun OnboardingScreen(
@@ -64,6 +66,10 @@ fun OnboardingScreen(
             )
         }
 
+        OnboardingIndicator(
+            modifier = Modifier.padding(bottom = 32.dp)
+        )
+
         // This Button will be pushed to the bottom.
         Button(
             onClick = onNavigateToApp,
@@ -80,5 +86,8 @@ fun OnboardingScreen(
 @Preview(showSystemUi = true)
 @Composable
 private fun OnboardingScreenPreview() {
-    OnboardingScreen(onNavigateToApp = {})
+    RelCircleTheme() {
+        OnboardingScreen(onNavigateToApp = {})
+
+    }
 }
