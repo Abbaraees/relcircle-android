@@ -7,6 +7,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.currentBackStackEntryAsState
+import me.abbaraees.relcircle.features.auth.navigation.AuthDestination.Login
+import me.abbaraees.relcircle.features.auth.navigation.AuthDestination.Signup
 import me.abbaraees.relcircle.navigation.Destination.Onboarding
 import me.abbaraees.relcircle.navigation.RelCircleNavBar
 import me.abbaraees.relcircle.navigation.RelCircleNavHost
@@ -16,9 +18,16 @@ fun RelCircleScreen(
     navController: NavHostController,
     modifier: Modifier = Modifier
 ) {
+    val preAuthDestinations = listOf(
+        Onboarding::class.qualifiedName,
+        Login::class.qualifiedName,
+        Signup::class.qualifiedName
+    )
+
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = backStackEntry?.destination
-    val showNavbar = currentDestination?.route != Onboarding::class.qualifiedName
+    val showNavbar = currentDestination?.route !in preAuthDestinations
+
     Scaffold(
         bottomBar = {
             if (showNavbar) {

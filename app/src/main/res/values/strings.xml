@@ -2,4 +2,8 @@
     <string name="app_name">RelCircle</string>
     <string name="onboarding1_description">Never lose touch with people who matter most. Track your relationship in one beautiful place</string>
     <string name="onboarding1_title">Stay Connected</string>
+    <string name="onboarding2_title">Organize Your Circles</string>
+    <string name="onboarding2_description">Group your contacts into meaningful circles - family, friends, work, and more.</string>
+    <string name="onboarding3_title">Never Forget</string>
+    <string name="onboarding3_description">Set reminders to reach out and keep your relationships growing strong.</string>
 </resources>

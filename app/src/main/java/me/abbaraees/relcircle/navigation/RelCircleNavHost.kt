@@ -5,6 +5,9 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import me.abbaraees.relcircle.features.auth.navigation.AuthDestination.Login
+import me.abbaraees.relcircle.features.auth.navigation.authNavigation
+import me.abbaraees.relcircle.features.auth.ui.screens.LoginScreen
 import me.abbaraees.relcircle.features.circles.ui.screens.CirclesScreen
 import me.abbaraees.relcircle.features.home.ui.HomeScreen
 import me.abbaraees.relcircle.features.onboarding.ui.OnboardingScreen
@@ -29,8 +32,9 @@ fun RelCircleNavHost(
         composable<Circles> {
             CirclesScreen(modifier)
         }
+        authNavigation()
         composable<Onboarding> {
-            OnboardingScreen {navController.navigate(Home) {
+            OnboardingScreen {navController.navigate(Login) {
                 popUpTo(Onboarding) {
                     inclusive = true
                 }
@@ -42,6 +46,10 @@ fun RelCircleNavHost(
         composable<Profile> {
             ProfileScreen()
         }
+        composable<Login> {
+            LoginScreen()
+        }
+
 
     }
 }
